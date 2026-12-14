@@ -1,6 +1,6 @@
 name = "functionalAlgorithms"
 version = "0.1.0"
-defaultTargets = ["Basics", "Sorting", "Selection", "SelectionExercises", "SelectionTime", "BinaryTrees", "BinarySearchTrees", "AbstractDataTypes", "TwoThreeTrees", "RedBlackTrees", "AVL", "SetOperations", "LeftistHeaps", "SkewHeaps"]
+defaultTargets = ["Basics", "Sorting", "Selection", "SelectionExercises", "SelectionTime", "BinaryTrees", "BinarySearchTrees", "AbstractDataTypes", "SetClients", "TwoThreeSet", "TwoThreeTrees", "RedBlackSet", "RedBlackTrees", "AVL", "AVLSet", "SetOperations", "BraunCosts", "BraunTrees", "Tries", "Huffman", "HuffmanSwaps", "LeftistHeaps", "BraunPriorityQueue", "BinomialHeaps", "DynamicProgramming", "Knuth", "AmortizedAnalysis", "Queues", "SplayTrees", "SkewHeaps", "PairingHeaps"]
 
 [[require]]
 name = "mathlib"
@@ -40,8 +40,20 @@ name = "AbstractDataTypes"
 srcDir = "chapters/06 - Abstract Data Types"
 
 [[lean_lib]]
+name = "SetClients"
+srcDir = "chapters/06 - Abstract Data Types"
+
+[[lean_lib]]
+name = "TwoThreeSet"
+srcDir = "chapters/07 - 2-3 Trees"
+
+[[lean_lib]]
 name = "TwoThreeTrees"
 srcDir = "chapters/07 - 2-3 Trees"
+
+[[lean_lib]]
+name = "RedBlackSet"
+srcDir = "chapters/08 - Red-Black Trees"
 
 [[lean_lib]]
 name = "RedBlackTrees"
@@ -52,13 +64,69 @@ name = "AVL"
 srcDir = "chapters/09 - AVL Trees"
 
 [[lean_lib]]
+name = "AVLSet"
+srcDir = "chapters/09 - AVL Trees"
+
+[[lean_lib]]
 name = "SetOperations"
 srcDir = "chapters/10 - Beyond Insert and Delete - Union, Intersection and Difference"
+
+[[lean_lib]]
+name = "BraunCosts"
+srcDir = "chapters/11 - Arrays via Braun Trees"
+
+[[lean_lib]]
+name = "BraunTrees"
+srcDir = "chapters/11 - Arrays via Braun Trees"
+
+[[lean_lib]]
+name = "Tries"
+srcDir = "chapters/12 - Tries"
+
+[[lean_lib]]
+name = "Huffman"
+srcDir = "chapters/13 - Huffman's Algorithm"
+
+[[lean_lib]]
+name = "HuffmanSwaps"
+srcDir = "chapters/13 - Huffman's Algorithm"
 
 [[lean_lib]]
 name = "LeftistHeaps"
 srcDir = "chapters/15 - Leftist Heaps"
 
 [[lean_lib]]
+name = "BraunPriorityQueue"
+srcDir = "chapters/16 - Priority Queues via Braun Trees"
+
+[[lean_lib]]
+name = "BinomialHeaps"
+srcDir = "chapters/17 - Binomial Heaps"
+
+[[lean_lib]]
+name = "DynamicProgramming"
+srcDir = "chapters/18 - Dynamic Programming"
+
+[[lean_lib]]
+name = "Knuth"
+srcDir = "chapters/18 - Dynamic Programming"
+
+[[lean_lib]]
+name = "AmortizedAnalysis"
+srcDir = "chapters/19 - Amortized Analysis"
+
+[[lean_lib]]
+name = "Queues"
+srcDir = "chapters/20 - Queues"
+
+[[lean_lib]]
+name = "SplayTrees"
+srcDir = "chapters/21 - Splay Trees"
+
+[[lean_lib]]
 name = "SkewHeaps"
 srcDir = "chapters/22 - Skew Heaps"
+
+[[lean_lib]]
+name = "PairingHeaps"
+srcDir = "chapters/23 - Pairing Heaps"

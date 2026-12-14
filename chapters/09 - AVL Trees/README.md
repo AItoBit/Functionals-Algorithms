@@ -4,9 +4,9 @@
 
 ## Lean 4
 
-[AVL.lean](AVL.lean)
+[AVL.lean](AVL.lean) · [AVLSet.lean](AVLSet.lean)
 
-The proofs include 9.1–9.7 and Exercises 9.1–9.7. They cover the logarithmic bound, generalized balance, Fibonacci shapes, linear construction, height-based and balance-factor updates, and simulation of the four-constructor representation. The preservation results concern balance and height changes. `split_max` returns an option on empty input.
+The proofs include 9.1–9.7 and Exercises 9.1–9.7. They cover the logarithmic bound, generalized balance, Fibonacci shapes, linear construction, height-based and balance-factor updates, and simulation of the four-constructor representation. The preservation results treat balance and height changes. The companion `AVLSet` verifies the Chapter 6 set laws for all three representations and all positive height gaps. `split_max` returns an option on empty input.
 
 [Build and verification](../../VERIFICATION.md)
 

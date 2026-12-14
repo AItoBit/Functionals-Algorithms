@@ -243,3 +243,38 @@ theorem Tmom_linear : ∃ C D : ℝ, 0 < C ∧ 0 ≤ D ∧
     (Nat.cast_le.mpr (Tmom_select_bound k xs)).trans (h xs.length)⟩
 
 end FunctionalAlgorithms.Selection
+
+namespace FunctionalAlgorithms.Selection
+
+/-- Exercise 3.8, part 2. Multiply the sum of the two leading fractions
+by `2*w`. The bound from `mom_bounds_general` contracts first at width 5. -/
+theorem contracting_width (w : ℕ) : 2 + w + w / 2 < 2 * w ↔ 5 ≤ w := by omega
+
+/-- Quantitative version including rounding. The first recursive call
+processes all group medians and the second one processes at most one side. -/
+theorem group_work_bound {α : Type*} [LinearOrder α] [Inhabited α]
+    {w : ℕ} (hw : 0 < w) (xs : List α) :
+    let ms := (chop w xs).map median
+    let M := median ms
+    2 * w * (ms.length + max (lower M xs).length (upper M xs).length) ≤
+      (2 + w + w/2) * (xs.length + (w-1)) := by
+  let g := (xs.length + (w-1)) / w
+  let ms := (chop w xs).map median
+  have he : ms.length = g := by rw [show ms = _ from rfl, List.length_map, length_chop hw]
+  have hb : max (lower (median ms) xs).length (upper (median ms) xs).length ≤
+      w/2 * g + (w-w/2)*(g/2) :=
+    max_le (mom_bounds_general hw xs).1 (mom_bounds_general hw xs).2
+  have hd : (w-w/2) * (g/2*2) ≤ (w-w/2) * g := Nat.mul_le_mul_left _ (by omega)
+  have heq : w-w/2 + w/2 = w := by omega
+  have hc : 2 * (ms.length + max (lower (median ms) xs).length
+      (upper (median ms) xs).length) ≤ (2+w+w/2)*g := by
+    rw [he]
+    nlinarith [congrArg (fun z : ℕ => z*g) heq]
+  calc
+    _ = w * (2 * (ms.length + max (lower (median ms) xs).length
+        (upper (median ms) xs).length)) := by dsimp only [ms]; ring
+    _ ≤ w * ((2+w+w/2)*g) := Nat.mul_le_mul_left _ hc
+    _ = (2+w+w/2)*(w*g) := by ring
+    _ ≤ _ := Nat.mul_le_mul_left _ (Nat.mul_div_le _ _)
+
+end FunctionalAlgorithms.Selection
