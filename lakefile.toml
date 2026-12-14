@@ -1,0 +1,64 @@
+name = "functionalAlgorithms"
+version = "0.1.0"
+defaultTargets = ["Basics", "Sorting", "Selection", "SelectionExercises", "SelectionTime", "BinaryTrees", "BinarySearchTrees", "AbstractDataTypes", "TwoThreeTrees", "RedBlackTrees", "AVL", "SetOperations", "LeftistHeaps", "SkewHeaps"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "f897ebcf72cd16f89ab4577d0c826cd14afaafc7"
+
+[[lean_lib]]
+name = "Basics"
+srcDir = "chapters/01 - Basics"
+
+[[lean_lib]]
+name = "Sorting"
+srcDir = "chapters/02 - Sorting"
+
+[[lean_lib]]
+name = "Selection"
+srcDir = "chapters/03 - Selection"
+
+[[lean_lib]]
+name = "SelectionExercises"
+srcDir = "chapters/03 - Selection"
+
+[[lean_lib]]
+name = "SelectionTime"
+srcDir = "chapters/03 - Selection"
+
+[[lean_lib]]
+name = "BinaryTrees"
+srcDir = "chapters/04 - Binary Trees"
+
+[[lean_lib]]
+name = "BinarySearchTrees"
+srcDir = "chapters/05 - Binary Search Trees"
+
+[[lean_lib]]
+name = "AbstractDataTypes"
+srcDir = "chapters/06 - Abstract Data Types"
+
+[[lean_lib]]
+name = "TwoThreeTrees"
+srcDir = "chapters/07 - 2-3 Trees"
+
+[[lean_lib]]
+name = "RedBlackTrees"
+srcDir = "chapters/08 - Red-Black Trees"
+
+[[lean_lib]]
+name = "AVL"
+srcDir = "chapters/09 - AVL Trees"
+
+[[lean_lib]]
+name = "SetOperations"
+srcDir = "chapters/10 - Beyond Insert and Delete - Union, Intersection and Difference"
+
+[[lean_lib]]
+name = "LeftistHeaps"
+srcDir = "chapters/15 - Leftist Heaps"
+
+[[lean_lib]]
+name = "SkewHeaps"
+srcDir = "chapters/22 - Skew Heaps"
